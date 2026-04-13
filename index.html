@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temitayo | Product Designer & Full-Stack Developer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter and JetBrains Mono for a premium mono look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-green: #4ade80;
+            --bg-black: #000000;
+            --bg-card: #111111;
+            --bg-card-light: #1A1A1A;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-black);
+            color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+        }
+        .mono-accent {
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+        }
+        .heading-massive {
+            font-size: clamp(4rem, 12vw, 8rem);
+            line-height: 0.9;
+            letter-spacing: -0.04em;
+        }
+        .neon-line {
+            height: 1px;
+            background-color: var(--neon-green);
+        }
+        /* Page 3 Vertical Text Fix */
+        .vertical-text {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            transform: rotate(180deg);
+            background: linear-gradient(180deg, #FFFFFF 0%, #333333 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: clamp(5rem, 10vw, 8rem);
+            line-height: 0.8;
+            margin-right: auto;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+        .card-transition {
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        /* Grid Layouts */
+        .works-grid-custom {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 1.5rem;
+        }
+        @media (max-width: 1024px) {
+            .works-grid-custom {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neon: '#4ade80',
+                        card: '#111111',
+                        'card-light': '#1A1A1A'
+                    },
+                    lineHeight: {
+                        'editorial': '1.7',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="selection:bg-neon selection:text-black">
+
+    <!-- Universal Fixed Header -->
+    <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-md">
+        <div class="max-w-[1600px] mx-auto px-8 py-6 flex items-center justify-between">
+            <a href="#" class="text-xl font-black tracking-tighter text-white">TEMITAYO</a>
+            <div class="hidden md:flex space-x-12 mono-accent text-white/70">
+                <a href="#work" class="hover:text-neon transition-colors">WORK</a>
+                <a href="#leisure" class="hover:text-neon transition-colors">LEISURE</a>
+                <a href="#contact" class="hover:text-neon transition-colors">CONTACT</a>
+            </div>
+            <a href="#" class="bg-neon text-black px-8 py-3 font-bold text-sm uppercase tracking-widest hover:brightness-110 transition-all">
+                RESUME
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex flex-col justify-center px-8 max-w-[1600px] mx-auto pt-40 pb-20">
+            <div class="mb-8">
+                <span class="mono-accent text-neon font-bold">FULL-STACK DEVELOPER</span>
+            </div>
+            <h1 class="heading-massive font-black mb-12 text-white">
+                Hi, my name is <br>
+                Temita<span class="text-white/30">yo</span>
+            </h1>
+            <p class="w-full md:w-[60%] text-xl text-white/70 leading-editorial font-light mb-32">
+                I'm a Product Designer crafting high-performance digital experiences. I balance editorial aesthetics with functional precision to build impactful business landing pages and mobile interfaces.
+            </p>
+            <div class="mt-auto flex items-center space-x-6">
+                <div class="neon-line w-16"></div>
+                <span class="mono-accent text-[0.65rem] text-neon">SCROLL TO EXPLORE</span>
+            </div>
+        </section>
+
+        <!-- Page 2: Selected Works (Rebuilt Asymmetrical Grid) -->
+        <section id="work" class="px-8 max-w-[1600px] mx-auto py-40">
+            <div class="mb-16">
+                <h2 class="text-4xl md:text-5xl font-black tracking-tighter text-white inline-block relative pb-4">
+                    Selected Works
+                    <div class="absolute bottom-0 left-0 w-16 h-1 bg-neon"></div>
+                </h2>
+            </div>
+
+            <div class="works-grid-custom">
+                <!-- Massive Feature Card (Left) -->
+                <div class="bg-card card-transition card-hover flex flex-col h-full group">
+                    <div class="h-[500px] overflow-hidden bg-[#050505]">
+                        <!-- Exact Geometric Dark Abstract Pattern -->
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Business Landing Page 3D Pattern" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="p-12 flex flex-col flex-grow">
+                        <span class="mono-accent text-neon mb-4">PROJECT 01</span>
+                        <h3 class="text-3xl font-bold text-white mb-4">Business Landing Page</h3>
+                        <p class="text-white/60 leading-editorial text-lg">Designing scalable design systems for enterprise-level applications that maintain visual integrity at scale.</p>
+                    </div>
+                </div>
+
+                <!-- Side Panel Stack (Right) -->
+                <div class="flex flex-col gap-6">
+                    <!-- Core Infrastructure Block -->
+                    <div class="bg-card-light p-12 card-transition card-hover flex-grow flex flex-col justify-center">
+                        <div class="text-neon text-2xl font-mono mb-8 font-bold">[ &gt;_ ]</div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Core Infrastructure</h3>
+                        <p class="text-white/60 leading-editorial text-lg mb-8">Designing scalable design systems and high-conversion landing pages that evolve alongside your business vision and long-term growth.</p>
+                        <a href="#" class="mono-accent text-neon hover:translate-x-2 transition-transform self-start mt-auto">VIEW STACK &rarr;</a>
+                    </div>
+
+                    <!-- Bottom Row (Two smaller blocks) -->
+                    <div class="grid grid-cols-2 gap-6 h-[250px]">
+                        <div class="bg-card p-8 card-transition card-hover flex flex-col justify-between">
+                            <h3 class="text-lg font-bold text-white mb-2">Modern branding and solutions</h3>
+                            <p class="text-white/40 text-sm leading-editorial">Conversion-optimized landing pages for high-traffic platforms, where minimalist design meets maximum performance</p>
+                        </div>
+                        <div class="bg-card p-8 card-transition card-hover flex flex-col justify-between relative">
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2">Mobile App Design and Solutions</h3>
+                                <p class="text-white/40 text-sm leading-editorial">Where functional logic meets editorial UI—crafting mobile solutions that prioritize user clarity and aesthetic distinction</p>
+                            </div>
+                            <div class="absolute bottom-6 right-8 text-neon text-3xl opacity-50">&#9729;</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 3: Personal Section ("Beyond the Terminal") -->
+        <section id="leisure" class="px-8 max-w-[1600px] mx-auto py-40 border-t border-white/10">
+            <div class="mono-accent text-neon mb-16">OFF THE CLOCK</div>
+            
+            <div class="flex flex-col lg:flex-row gap-16 lg:gap-32">
+                <!-- Left Half: Large Vertical Text -->
+                <div class="lg:w-1/3 flex items-start justify-start lg:justify-center">
+                    <h2 class="vertical-text font-black tracking-tighter">
+                        Beyond the terminal.
+                    </h2>
+                </div>
+                
+                <!-- Right Half: Clean Two-Column Grid -->
+                <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-16 lg:pt-32">
+                    
+                    <!-- Column 1: Music Creation -->
+                    <div class="space-y-8">
+                        <div class="aspect-[4/5] bg-card overflow-hidden">
+                            <!-- Exact image: Comprehensive mixing console -->
+                            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Music Mixing Console" 
+                                 class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-4">Music Creation</h3>
+                            <p class="text-white/60 leading-editorial text-lg">When I'm not coding, you'll find me in my home studio. I specialize in R&B and general gospel music production, exploring the intersection of organic textures and synthetic rhythms.</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: The Human Element -->
+                    <div class="space-y-8">
+                        <div class="aspect-[4/5] bg-card overflow-hidden">
+                            <!-- Exact image: Two women at desk near window -->
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=800&auto=format&fit=crop" 
+                                 alt="The Human Element - Two women at a desk" 
+                                 class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                                 loading="lazy">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-4">The Human Element</h3>
+                            <p class="text-white/60 leading-editorial text-lg">Balance is vital. I cherish time spent with family and friends, whether it's exploring new culinary spots in the city or hosting quiet evenings. These moments are the true source of my creative energy.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Call to Action Section -->
+        <section id="contact" class="px-8 max-w-[1600px] mx-auto py-64 flex flex-col items-center text-center space-y-12 border-t border-white/10">
+            <span class="mono-accent text-neon tracking-widest">COLLABORATION</span>
+            <h2 class="text-5xl md:text-7xl font-black tracking-tighter text-white max-w-4xl">
+                Let’s build something extraordinary.
+            </h2>
+            <a href="mailto:oyadijitemitayo@gmail.com" 
+               class="text-3xl md:text-5xl font-bold text-white hover:text-neon transition-colors border-b-2 border-transparent hover:border-neon pb-2 mt-8">
+                oyadijitemitayo@gmail.com
+            </a>
+        </section>
+    </main>
+
+    <footer class="px-8 py-12 text-center">
+        <p class="mono-accent text-[0.65rem] text-white/30 tracking-widest">
+            &copy; 2026 TEMITAYO. ALL RIGHTS RESERVED.
+        </p>
+    </footer>
+
+</body>
+</html>

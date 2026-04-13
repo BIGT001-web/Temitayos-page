@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Works | Temitayo</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter and JetBrains Mono for a premium mono look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-green: #4ade80;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+        .mono-accent {
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+        }
+        .heading-massive {
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 0.9;
+            letter-spacing: -0.04em;
+        }
+        .neon-line {
+            height: 1px;
+            background-color: var(--neon-green);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            opacity: 0.9;
+        }
+        .card-transition {
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neon: '#4ade80',
+                    },
+                    lineHeight: {
+                        'editorial': '1.8',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white selection:bg-neon selection:text-black">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-xl border-b border-white/5">
+        <div class="max-w-[1400px] mx-auto px-8 py-6 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-black tracking-tighter">TEMITAYO</a>
+            <div class="hidden md:flex space-x-12 mono-accent">
+                <a href="page2.html" class="text-neon transition-colors">Work</a>
+                <a href="index.html#leisure" class="hover:text-neon transition-colors">Leisure</a>
+                <a href="index.html#contact" class="hover:text-neon transition-colors">Contact</a>
+            </div>
+            <a href="#" class="bg-neon text-black px-6 py-2.5 font-bold text-sm uppercase tracking-wider hover:brightness-110 transition-all rounded-sm">
+                Resume
+            </a>
+        </div>
+    </nav>
+
+    <main class="pt-48">
+        <!-- Header -->
+        <section class="px-8 max-w-[1400px] mx-auto mb-32">
+            <span class="mono-accent text-neon mb-4 inline-block">PROJECT CASE STUDIES</span>
+            <h1 class="heading-massive font-black mb-8">Selected <br>Works.</h1>
+            <p class="w-full md:w-[60%] text-white/40 text-lg leading-editorial font-light">
+                A collection of digital experiences where strategy meets execution. Every project is an opportunity to solve complex problems through clean design and robust engineering.
+            </p>
+        </section>
+
+        <!-- Works Grid -->
+        <section class="px-8 max-w-[1400px] mx-auto py-32 space-y-32">
+            <!-- Project 01 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center group">
+                <div class="aspect-[16/9] bg-[#0A0A0A] border border-white/5 overflow-hidden card-transition group-hover:border-neon/20">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" 
+                         alt="Business Landing Page" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                </div>
+                <div class="space-y-6">
+                    <span class="mono-accent text-neon">PROJECT 01</span>
+                    <h2 class="text-5xl font-black tracking-tighter">Business Landing Page</h2>
+                    <p class="text-white/60 leading-editorial text-lg">Designing scalable design systems for enterprise-level applications that maintain visual integrity at scale. This project involved creating a modular component library that reduced design-to-development time by 40%.</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="neon-line w-12"></div>
+                        <a href="#" class="mono-accent text-neon hover:translate-x-2 transition-transform">READ CASE STUDY &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 02 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center group">
+                <div class="order-2 md:order-1 space-y-6 text-right flex flex-col items-end">
+                    <span class="mono-accent text-neon">PROJECT 02</span>
+                    <h2 class="text-5xl font-black tracking-tighter">Core Infrastructure</h2>
+                    <p class="text-white/60 leading-editorial text-lg">Building resilient architectures for modern web applications. Focused on performance optimization and developer experience across distributed systems.</p>
+                    <div class="flex items-center space-x-4">
+                        <a href="#" class="mono-accent text-neon hover:-translate-x-2 transition-transform">&larr; VIEW STACK</a>
+                        <div class="neon-line w-12"></div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 aspect-[16/9] bg-[#0A0A0A] border border-white/5 overflow-hidden card-transition group-hover:border-neon/20">
+                    <img src="https://images.unsplash.com/photo-1551288049-bbbda5366392?q=80&w=1200&auto=format&fit=crop" 
+                         alt="Core Infrastructure" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700">
+                </div>
+            </div>
+
+            <!-- Additional Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="group space-y-6">
+                    <div class="aspect-square bg-[#0A0A0A] border border-white/5 overflow-hidden card-transition group-hover:border-neon/20">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=800&auto=format&fit=crop" 
+                             alt="Modern Branding" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="mono-accent text-neon text-[0.65rem]">BRANDING</span>
+                        <h3 class="text-2xl font-bold">Modern Identity</h3>
+                    </div>
+                </div>
+                <div class="group space-y-6 mt-12">
+                    <div class="aspect-square bg-[#0A0A0A] border border-white/5 overflow-hidden card-transition group-hover:border-neon/20">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop" 
+                             alt="Mobile UX" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="mono-accent text-neon text-[0.65rem]">MOBILE UX</span>
+                        <h3 class="text-2xl font-bold">Intuitive Flows</h3>
+                    </div>
+                </div>
+                <div class="group space-y-6 mt-24">
+                    <div class="aspect-square bg-[#0A0A0A] border border-white/5 overflow-hidden card-transition group-hover:border-neon/20">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=800&auto=format&fit=crop" 
+                             alt="Data Viz" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000">
+                    </div>
+                    <div class="space-y-2">
+                        <span class="mono-accent text-neon text-[0.65rem]">DATA VIZ</span>
+                        <h3 class="text-2xl font-bold">Visual Analytics</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="px-8 max-w-[1400px] mx-auto py-48 flex flex-col items-center text-center space-y-8 border-t border-white/5">
+            <span class="mono-accent text-neon">NEXT STEPS</span>
+            <h2 class="text-5xl md:text-7xl font-black tracking-tighter">Have a project in mind?</h2>
+            <a href="mailto:oyadijitemitayo@gmail.com" 
+               class="text-3xl md:text-5xl font-bold hover:text-neon transition-colors border-b-2 border-white/10 hover:border-neon pb-2">
+                Let's Talk
+            </a>
+        </section>
+    </main>
+
+    <footer class="px-8 py-16 border-t border-white/5 text-center">
+        <p class="mono-accent text-[0.65rem] text-white/20">
+            &copy; 2026 TEMITAYO. ALL RIGHTS RESERVED.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
